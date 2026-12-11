@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Military Backpack: a 3D scroll story (concept) | Le Thi Hong Nga</title>
+<meta name="description" content="A scroll-driven product story for a 28L cabin backpack: depth, zoom and colour changes that follow the scroll. Portfolio concept by Le Thi Hong Nga.">
+<meta name="theme-color" content="#EDE6D6">
+<link rel="canonical" href="https://liam-to.github.io/lethihongnga/experience/military-backpack/index.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#plain">Skip the animation</a>
+<header class="top">
+  <a class="back" href="../../3d-scroll.html">&larr; Back to portfolio</a>
+  <span class="tag">Concept · Le Thi Hong Nga</span>
+</header>
+
+<section class="exp" id="exp" aria-label="Product story: military backpack">
+  <div class="bg" id="bg"></div>
+
+  <div class="words" aria-hidden="true">
+    <div class="word w1" id="w1">MILITARY</div>
+    <div class="word w2" id="w2">TOUGH.</div>
+    <div class="word w3" id="w3">SECURE.</div>
+    <div class="word w4" id="w4">REACH.</div>
+    <div class="word w5" id="w5">28L</div>
+  </div>
+
+  <p class="kicker" id="kicker">28L cabin backpack · a scroll story</p>
+  <div class="shards" id="shards" aria-hidden="true"></div>
+
+  <!-- seat for the under-seat chapter -->
+  <svg class="seat" id="seat" viewBox="0 0 400 420" aria-hidden="true">
+    <rect x="60" y="20" width="250" height="210" rx="38" fill="#2a3446"/>
+    <rect x="30" y="215" width="340" height="62" rx="24" fill="#344057"/>
+    <rect x="70" y="277" width="14" height="130" rx="6" fill="#222b3a"/>
+    <rect x="316" y="277" width="14" height="130" rx="6" fill="#222b3a"/>
+    <rect x="30" y="403" width="340" height="8" rx="4" fill="#1b2230"/>
+  </svg>
+
+  <div class="bagbox" id="bagbox">
+    <div class="drop" id="drop">
+      <div class="tilt" id="tilt">
+        <div class="bag3d" id="bag3d">
+          <div class="slabs" id="slabs"></div>
+          <img class="front" id="front" src="img/bag.webp" alt="Yellow military-style cabin backpack with MOLLE webbing, carabiner, side pocket and top handle" width="1200" height="1486">
+          <i class="ring r-molle" data-ring="molle"></i>
+          <i class="ring r-lock" data-ring="lock"></i>
+          <i class="ring r-pocket" data-ring="pocket"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="floor" id="floor" aria-hidden="true"></div>
+
+  <figure class="photo" id="photo" aria-hidden="true"><img src="img/gym.jpg" alt=""></figure>
+  <p class="photo-line" id="photoLine">From the gym to the gate.</p>
+
+  <aside class="card" id="card1" aria-live="polite">
+    <img class="ci" src="img/ic_molle.png" alt="" width="64" height="64">
+    <div><span class="idx">01 / 04</span><h2>MOLLE Webbing</h2><p>Clip on extra gear your way</p></div>
+  </aside>
+  <aside class="card" id="card2">
+    <svg class="ci" viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="18" width="24" height="16" rx="3.5"/><path d="M13 18v-5a7 7 0 0 1 14 0v5"/><circle cx="20" cy="26" r="2.2" fill="#fff"/><path d="M20 28v3"/></svg>
+    <div><span class="idx">02 / 04</span><h2>Lockable Sliders</h2><p>Keep your essentials secure</p></div>
+  </aside>
+  <aside class="card" id="card3">
+    <svg class="ci" viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17 5h6v4l2.5 3.5V34a2.5 2.5 0 0 1-2.5 2.5h-6A2.5 2.5 0 0 1 14.5 34V12.5L17 9z"/><path d="M14.5 17h11M14.5 27h11"/></svg>
+    <div><span class="idx">03 / 04</span><h2>Water Bottle Pocket</h2><p>Side pocket, always in reach</p></div>
+  </aside>
+  <aside class="card" id="card4">
+    <img class="ci" src="img/ic_underseat.png" alt="" width="64" height="64">
+    <div><span class="idx">04 / 04</span><h2>Under-seat 28L Cabin Size</h2><p>Carry-on ready, no hassle</p></div>
+  </aside>
+
+  <div class="finale" id="finale">
+    <div class="string"></div>
+    <div class="hang" id="hang">
+      <div class="hole"></div>
+      <span class="k">MILITARY BACKPACK</span>
+      <strong>Your adventure,<br>your style.</strong>
+      <span class="s">28L · Under-seat · Lockable</span>
+      <span class="cta" role="img" aria-label="Shop Now button (demo)">Shop Now <svg width="26" height="18" viewBox="0 0 34 22"><path d="M2 11h28M21 2l9 9-9 9" fill="none" stroke="#15130a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </div>
+    <p class="note">Portfolio concept. Not an official brand page.</p>
+  </div>
+
+  <div class="hud" aria-hidden="true">
+    <div class="chap"><b id="chapNum">01</b><span id="chapName">Military</span></div>
+    <div class="bar"><i id="barFill"></i></div>
+  </div>
+  <div class="hint" id="hint" aria-hidden="true"><span>Scroll</span><i></i></div>
+</section>
+
+<section class="plain" id="plain" aria-label="Product features (plain version)">
+  <h2>Military Backpack, 28L</h2>
+  <ul>
+    <li><b>MOLLE Webbing.</b> Clip on extra gear your way.</li>
+    <li><b>Lockable Sliders.</b> Keep your essentials secure.</li>
+    <li><b>Water Bottle Pocket.</b> Side pocket, always in reach.</li>
+    <li><b>Under-seat 28L Cabin Size.</b> Carry-on ready, no hassle.</li>
+  </ul>
+  <p>A portfolio concept by Le Thi Hong Nga. Product photography belongs to its owner.</p>
+</section>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
